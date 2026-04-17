@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>TP4 - CSS Grid</title>
+  <style>
+
+    body {
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+      padding: 30px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+    }
+
+    .box {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .box:hover {
+      transform: scale(1.05);
+    }
+
+    .box img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .box h2 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .box button {
+      margin-top: 10px;
+      padding: 8px 20px;
+      background-color: #db5334;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .box button:hover {
+      background-color: #b93529;
+    }
+
+    
+    .box1 { grid-column: 1 / 2; grid-row: 1 / 2; }
+    .box2 { grid-column: 2 / 4; grid-row: 1 / 2; }
+    .box3 { grid-column: 1 / 2; grid-row: 2 / 3; }
+    .box4 { grid-column: 2 / 3; grid-row: 2 / 3; }
+    .box5 { grid-column: 3 / 4; grid-row: 2 / 3; }
+    .box6 { grid-column: 1 / 4; grid-row: 3 / 4; }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="box box1">
+      <img src="image.1.jpeg" alt="Outfit 1">
+      <h1>outfit 1 </h1>
+      <p>look kajwel</p>
+      <button> cliquez ici </button>
+    </div>
+
+    <div class="box box2">
+      <img src="image.2.jpeg" alt="outfit 2">
+      <h1>outfit 2</h1>
+      <p>look cool </p>
+      <button>cliquez ici </button>
+    </div>
+
+    <div class="box box3">
+      <img src="image.3.jpeg" alt="outfit 3">
+      <h1>outfit 3</h1>
+      <p>soft look</p>
+      <button>cliquez ici </button>
+    </div>
+
+    <div class="box box4">
+      <img src="image.4.jpeg" alt="outfit 4">
+      <h2>outfit 4</h2>
+      <p>look chic</p>
+      <button>cliquez ici </button>
+    </div>
+
+    <div class="box box5">
+      <img src="image.5.jpeg" alt=" bags ">
+      <h1> bags </h1>
+      <p>  elgente </p>
+      <button>cliquez ici </button>
+    </div>
+
+    <div class="box box6">
+      <img src="image.6.jpeg" alt="acecorys">
+      <h1>accessorys</h1>
+      <p>girly</p>
+      <button>cliquez ici </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
